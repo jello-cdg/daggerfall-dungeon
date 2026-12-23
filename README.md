@@ -30,18 +30,18 @@ wearing armor** (iron/gold/diamond).
 
 ## Instalação no Prism Launcher (passo a passo)
 
-1. Baixa o `daggerfall-dungeon-0.1.0.jar` na aba **Releases** deste repositório.
+1. Baixa o `daggerfall-dungeon-0.1.1.jar` na aba **Releases** deste repositório.
 2. No Prism Launcher: **Adicionar instância** → Minecraft **1.20.1** → **Fabric**
    (loader 0.15.11 ou mais novo).
 3. Seleciona a instância → **Editar** → **Mods** → **Adicionar arquivo** →
-   escolhe o `daggerfall-dungeon-0.1.0.jar`.
+   escolhe o `daggerfall-dungeon-0.1.1.jar`.
 4. Ainda em **Mods**, clica em **Baixar mods** e instala o **Fabric API**
    para 1.20.1 (obrigatório).
 5. **Jogar** → cria/abre um mundo → digita `/dungeon enter` no chat.
 
 ## Prism Launcher install (EN)
 
-1. Download `daggerfall-dungeon-0.1.0.jar` from **Releases**.
+1. Download `daggerfall-dungeon-0.1.1.jar` from **Releases**.
 2. Prism Launcher: **Add Instance** → Minecraft **1.20.1** → **Fabric**
    (loader 0.15.11+).
 3. Select instance → **Edit** → **Mods** → **Add File** → pick the jar.
@@ -78,7 +78,7 @@ Requer JDK 17.
 
 ## Créditos / Credits
 
-Feito por **SobrinhoCDG** com o **Jello**, auditoria do DeepSeek e código do Qwen.
+Feito por **SobrinhoCDG**.
 Inspirado em *Daggerfall* (Bethesda, 1996) — projeto de fã, sem afiliação.
 
 Licença: MIT.
